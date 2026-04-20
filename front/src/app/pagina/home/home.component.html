@@ -1,0 +1,9 @@
+<h2>Dashboard 🔐</h2>
+
+<p *ngIf="auth.getToken()">
+  Usuario autenticado con JWT ✔
+</p>
+
+<button (click)="logout()">
+  Logout
+</button>

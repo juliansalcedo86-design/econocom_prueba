@@ -1,0 +1,47 @@
+<div class="container">
+
+  <!-- IZQUIERDA -->
+  <div class="left">
+    <img src="assets\images\login.svg" />
+  </div>
+
+  <!-- DERECHA -->
+  <div class="right">
+
+    <!-- LOGO ARRIBA IZQUIERDA -->
+    <img src="assets\images\logos\Logo-RD.svg" class="logo-img" />
+
+    <p class="subtitle">Inicia sesión en tu cuenta</p>
+
+    <form [formGroup]="form" (ngSubmit)="login()">
+
+      <input type="email" placeholder="Correo electrónico" formControlName="email" />
+
+      <div class="password-field">
+        <input type="password" placeholder="Contraseña" formControlName="password" />
+        <span class="eye">👁</span>
+      </div>
+
+      <button class="btn-primary">ENTRAR</button>
+
+      <p class="alt-text">Otras formas de acceso:</p>
+
+      <button type="button" class="btn-secondary">
+        ENTRAR CON SSO
+      </button>
+
+      <p class="register">
+        ¿No tienes cuenta? <span>Regístrate</span>
+      </p>
+
+    </form>
+
+    <!-- FOOTER ABAJO -->
+    <div class="bottom">
+      <span>🌐 IDIOMA: ES</span>
+      <img src="assets\images\logos\Econocom.svg" class="footer-logo" />
+    </div>
+
+  </div>
+
+</div>

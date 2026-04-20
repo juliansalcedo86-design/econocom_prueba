@@ -1,0 +1,127 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* IZQUIERDA */
+.left {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f3f3;
+}
+
+.left img {
+  width: 75%;
+  max-width: 600px;
+}
+
+/* DERECHA */
+.right {
+  width: 40%;
+  background: #f7f7f7;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 40px;
+}
+
+/* LOGO IZQUIERDA ARRIBA */
+.logo-img {
+  width: 160px;
+  align-self: flex-start; /* 🔥 CLAVE */
+  margin-bottom: 30px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  text-align: left;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* 🔥 controla todo el espaciado */
+}
+
+/* INPUTS */
+input {
+  padding: 9px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+/* PASSWORD ICON */
+.password-field {
+  position: relative;
+}
+
+.eye {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+}
+
+/* BOTONES */
+.btn-primary {
+  width: 100%;
+  padding: 10px 14px;   /* 🔥 antes era más grande */
+  background: #ff6a00;
+  color: white;
+  border: none;
+  border-radius: 4px;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 10px 14px;   /* 🔥 igual de compacto */
+  background: #1f6d73;
+  color: white;
+  border: none;
+  border-radius: 4px;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+}
+
+button {
+  margin-top: 8px;
+}
+
+/* TEXTO */
+.alt-text {
+  text-align: center;
+  margin: 20px 0 10px;
+}
+
+/* FOOTER ABAJO */
+.bottom {
+  margin-top: auto; /* 🔥 ESTO LO PEGA ABAJO */
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #777;
+}
+
+.footer-logo {
+  width: 120px;
+}
+
+
+
+
